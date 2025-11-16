@@ -7,6 +7,7 @@ const groq = new Groq({
 async function main(){
     const completions = await groq.chat.completions.create({
         temperature: 1,
+        max_completion_tokens: 110,
         model: 'llama-3.3-70b-versatile',
         messages: [
             {
@@ -24,3 +25,5 @@ async function main(){
 }
 
 main();
+
+// start from 2.30
